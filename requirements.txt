@@ -1,0 +1,6 @@
+# No external dependencies are required for this project.
+# Port Status Checker uses only Python's built-in standard library:
+# - socket (for TCP connections and DNS resolution)
+# - unittest / unittest.mock (for running the automated test suite)
+#
+# Recommended Python version: Python 3.9 or newer.
